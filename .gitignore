@@ -160,6 +160,15 @@ workshop_outputs/
 student_projects/
 evaluation_forms/
 
+# Runtime Reports and Data
+course_data.json
+report.json
+gsb_kurs_raporu_*.csv
+gsb_education.log
+gsb_config.json
+example_lessons_config.json
+test_data/
+
 # Comments for maintainers
 # This .gitignore is designed for educational content repository
 # Feel free to add project-specific ignores as needed

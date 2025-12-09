@@ -94,7 +94,7 @@ python scripts/index_builder.py --write
 
 - 📄 Ders Planı: [`ders_notlari/08_siber_guvenlik/ders_plani.md`](ders_notlari/08_siber_guvenlik/ders_plani.md)
 - 🖥️ Slayt: [`ders_notlari/08_siber_guvenlik/slayt_marp.md`](ders_notlari/08_siber_guvenlik/slayt_marp.md)
-- 🧪 Örnek Çalışma: [`ornek_calisma/video_ornekleri/capcut_proje_rehberi.md`](ornek_calisma/video_ornekleri/capcut_proje_rehberi.md)
+- 🧪 Örnek Çalışma: [`ornek_calisma/siber_guvenlik/guvenli_sifre_rehberi.md`](ornek_calisma/siber_guvenlik/guvenli_sifre_rehberi.md)
 - ⏰ Süre: 1 Saat (60 dakika)
 - 🎯 Hedefler:
   - Öğrencilerin dijital ortamda güvenli davranış sergilemelerini sağlamak, siber tehditleri tanımak ve kişisel verilerini koruma becerilerini geliştirmek.
@@ -112,6 +112,7 @@ python scripts/index_builder.py --write
 
 - 📄 Ders Planı: [`ders_notlari/10_chatgpt/ders_plani.md`](ders_notlari/10_chatgpt/ders_plani.md)
 - 🖥️ Slayt: [`ders_notlari/10_chatgpt/slayt_marp.md`](ders_notlari/10_chatgpt/slayt_marp.md)
+- 🧪 Örnek Çalışma: [`ornek_calisma/yapay_zeka_lab/chatgpt_prompt_rehberi.md`](ornek_calisma/yapay_zeka_lab/chatgpt_prompt_rehberi.md)
 - ⏰ Süre: 1 Saat (60 dakika)
 - 🎯 Hedefler:
   - Öğrencilerin ChatGPT ve benzeri AI araçlarını verimli kullanabilmek için etkili prompt yazma tekniklerini öğrenmelerini ve AI destekli öğrenme becerilerini geliştirmelerini sağlamak.
@@ -129,6 +130,7 @@ python scripts/index_builder.py --write
 
 - 📄 Ders Planı: [`ders_notlari/12_sosyal_medya_etik/ders_plani.md`](ders_notlari/12_sosyal_medya_etik/ders_plani.md)
 - 🖥️ Slayt: [`ders_notlari/12_sosyal_medya_etik/slayt_marp.md`](ders_notlari/12_sosyal_medya_etik/slayt_marp.md)
+- 🧪 Örnek Çalışma: [`ornek_calisma/sosyal_medya/dijital_kimlik_kontrol_listesi.md`](ornek_calisma/sosyal_medya/dijital_kimlik_kontrol_listesi.md)
 - ⏰ Süre: 1 Saat (60 dakika)
 - 🎯 Hedefler:
   - Öğrencilerin dijital vatandaşlık bilincini geliştirmelerini, sosyal medyayı etik ve sorumlu bir şekilde kullanmalarını, bilgi kirliliği ile mücadele edebilmelerini ve dijital kimliklerini bilinçli şekilde yönetmelerini sağlamak.

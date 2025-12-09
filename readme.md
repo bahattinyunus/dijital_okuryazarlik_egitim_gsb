@@ -1,15 +1,46 @@
-# 🚀 Dijital Okuryazarlık Eğitimi (GSB Gençlik Merkezi)
+# 🚀 GSB Dijital Okuryazarlık Eğitimi
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
-![Version](https://img.shields.io/badge/version-1.0-green.svg)
-![Language](https://img.shields.io/badge/language-Turkish-red.svg)
-![Lessons](https://img.shields.io/badge/lessons-12-orange.svg)
-![Duration](https://img.shields.io/badge/duration-12%20hours-purple.svg)
-![Level](https://img.shields.io/badge/level-beginner--friendly-brightgreen.svg)
+![GSB Banner](assets/banner.png)
 
-**GSB Gençlik Merkezlerinde** lise düzeyine yönelik **12 saatlik Dijital Okuryazarlık Eğitimi** için hazırlanmış **açık kaynak** eğitim materyali koleksiyonu. Eğitim tamamen **uygulamalı** olup her derste gençlerin aktif katılım sağlayabileceği bir araç, platform veya uygulama tanıtılmaktadır.
+<div align="center">
 
-> 💡 **Bu proje**, Gençlik ve Spor Bakanlığı bünyesinde dijital okuryazarlığın yaygınlaştırılması amacıyla geliştirilmiştir.
+![License](https://img.shields.io/badge/license-MIT-blue.svg?style=for-the-badge)
+![Python](https://img.shields.io/badge/python-3.8+-3776AB.svg?style=for-the-badge&logo=python&logoColor=white)
+![Lessons](https://img.shields.io/badge/lessons-12%20COMPLETE-success.svg?style=for-the-badge)
+![Status](https://img.shields.io/badge/status-ACTIVE-green.svg?style=for-the-badge)
+
+**GSB Gençlik Merkezleri için Hazırlanmış 12 Saatlik Kapsamlı Dijital Yetkinlik Programı**
+
+[📜 Ders İndeksi](INDEX.md) • [📊 Dashboard'u Görüntüle](scripts/dashboard.html) • [🛠️ Kurulum](#-hızlı-kurulum)
+
+</div>
+
+---
+
+## 🌟 Proje Hakkında
+**GSB Dijital Okuryazarlık Eğitimi**, lise düzeyindeki gençlerin dijital dünyada **üretken, güvenli ve bilinçli** bireyler olmalarını sağlamak amacıyla geliştirilmiş açık kaynaklı bir müfredattır.
+
+> 💡 **Vizyon**: Sadece tüketen değil, teknolojiyi kullanarak **değer üreten** bir nesil.
+
+## 🚀 Hızlı Kurulum
+
+Projeyi bilgisayarınıza indirdikten sonra, otomatik kurulum scripti ile hemen başlayabilirsiniz:
+
+```bash
+# 1. Proje dizinine gidin
+cd gsb_eğitim
+
+# 2. Kurulum sihirbazını çalıştırın
+python setup_project.py
+```
+
+Bu script sizin için:
+- ✅ Gerekli kütüphaneleri yükler
+- ✅ Klasör yapısını kontrol eder
+- ✅ İçerik sağlık taraması yapar
+- ✅ Güncel ders indeksini oluşturur
+
+---
 
 ## 🎯 Eğitim Amacı
 

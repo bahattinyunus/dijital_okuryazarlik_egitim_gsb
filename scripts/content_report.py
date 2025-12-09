@@ -147,8 +147,11 @@ def guess_example(slug: str, examples_root: Path) -> Optional[Path]:
         "05_trello": "proje_yonetimi/kanban_sablonlari.md",
         "06_notion": "proje_yonetimi/kanban_sablonlari.md",
         "07_google_drive": "google_workspace/dokuman_sablonlari.md",
+        "08_siber_guvenlik": "siber_guvenlik/guvenli_sifre_rehberi.md",
         "09_yapay_zeka": "yapay_zeka_lab/ai_proje_atolyesi.md",
+        "10_chatgpt": "yapay_zeka_lab/chatgpt_prompt_rehberi.md",
         "11_capcut": "video_ornekleri/capcut_proje_rehberi.md",
+        "12_sosyal_medya_etik": "sosyal_medya/dijital_kimlik_kontrol_listesi.md",
     }
     rel = mapping.get(slug)
     if not rel:

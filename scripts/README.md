@@ -502,6 +502,6 @@ def test_function():
 
 ---
 
-**Son Güncelleme**: 19 Kasım 2024  
+**Son Güncelleme**: 09 Aralık 2025  
 **Python Versiyon**: 3.8+  
 **Lisans**: MIT
