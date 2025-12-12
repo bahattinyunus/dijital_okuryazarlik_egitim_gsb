@@ -1,250 +1,167 @@
 # 🚀 GSB Dijital Okuryazarlık Eğitimi
 
-![GSB Banner](assets/banner.png)
-
 <div align="center">
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg?style=for-the-badge)
-![Python](https://img.shields.io/badge/python-3.8+-3776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-![Lessons](https://img.shields.io/badge/lessons-12%20COMPLETE-success.svg?style=for-the-badge)
-![Status](https://img.shields.io/badge/status-ACTIVE-green.svg?style=for-the-badge)
+![GSB Banner](assets/banner.png)
+
+### 🌟 Geleceğin Teknolojisini Bugünden Keşfedin
+
+[![License](https://img.shields.io/badge/license-MIT-blue.svg?style=for-the-badge&color=005eb8)](LICENSE)
+[![Python](https://img.shields.io/badge/python-3.8+-3776AB.svg?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Lessons](https://img.shields.io/badge/lessons-12%20COMPLETE-success.svg?style=for-the-badge&color=2ea44f)](INDEX.md)
+[![Status](https://img.shields.io/badge/status-ACTIVE-green.svg?style=for-the-badge&color=2ea44f)](https://github.com/bahattinyunus/dijital_okuryazarlik_egitim_gsb)
+[![GSB](https://img.shields.io/badge/GSB-Gençlik%20Merkezleri-red.svg?style=for-the-badge&logo=turkey&logoColor=white)](https://gsb.gov.tr)
 
 **GSB Gençlik Merkezleri için Hazırlanmış 12 Saatlik Kapsamlı Dijital Yetkinlik Programı**
 
-[📜 Ders İndeksi](INDEX.md) • [📊 Dashboard'u Görüntüle](scripts/dashboard.html) • [🛠️ Kurulum](#-hızlı-kurulum)
+[📜 Ders İndeksi](INDEX.md) • [📊 Dashboard](scripts/dashboard.html) • [🐛 Hata Bildir](https://github.com/bahattinyunus/dijital_okuryazarlik_egitim_gsb/issues) • [✨ İletişim](https://github.com/bahattinyunus)
 
 </div>
 
 ---
 
 ## 🌟 Proje Hakkında
-**GSB Dijital Okuryazarlık Eğitimi**, lise düzeyindeki gençlerin dijital dünyada **üretken, güvenli ve bilinçli** bireyler olmalarını sağlamak amacıyla geliştirilmiş açık kaynaklı bir müfredattır.
+**GSB Dijital Okuryazarlık Eğitimi**, lise düzeyindeki gençlerin dijital dünyada sadece tüketici değil, **üretken, güvenli ve bilinçli** liderler olmalarını sağlamak amacıyla geliştirilmiş, **açık kaynaklı** ve **topluluk odaklı** bir müfredattır.
 
-> 💡 **Vizyon**: Sadece tüketen değil, teknolojiyi kullanarak **değer üreten** bir nesil.
+> 💡 **Vizyonumuz**: Teknolojiyi, insanlığın yararına değer üretmek için kullanan bir nesil yetiştirmek.
 
-## 🚀 Hızlı Kurulum
+## 🗺️ Eğitim Yol Haritası (Curriculum Path)
 
-Projeyi bilgisayarınıza indirdikten sonra, otomatik kurulum scripti ile hemen başlayabilirsiniz:
+```mermaid
+graph LR
+    A[🚀 Başlangıç] --> B(🎨 Tasarım & Üretim)
+    B --> C(📝 İşbirliği & Ofis)
+    C --> D(🔐 Güvenlik & Veri)
+    D --> E(🤖 Yapay Zeka & Gelecek)
+    E --> F[🏆 Dijital Lider]
+
+    subgraph "Modül 1: Yaratıcılık"
+    B
+    end
+    subgraph "Modül 2: Verimlilik"
+    C
+    end
+    subgraph "Modül 3: Farkındalık"
+    D
+    end
+    subgraph "Modül 4: İnovasyon"
+    E
+    end
+    
+    style A fill:#f9f,stroke:#333,stroke-width:2px
+    style F fill:#bbf,stroke:#333,stroke-width:2px
+```
+
+---
+
+## 🎯 Neden Bu Eğitim?
+
+| 🚀 **Pratik Odaklı** | 🛡️ **Güvenlik Öncelikli** | 🤝 **İşbirlikçi** | 🤖 **Gelecek Vizyonu** |
+| :--- | :--- | :--- | :--- |
+| Teoriden çok pratiğe dayalı, proje bazlı öğrenme. | Siber zorbalık, phishing ve dijital ayak izi farkındalığı. | Ortak çalışma ve bulut teknolojileri ile takım ruhu. | Yapay zeka ve ChatGPT ile çağın ötesinde yetkinlikler. |
+
+---
+
+## 📌 Detaylı Ders Programı
+
+<details>
+<summary><h3>🎨 Modül 1: Dijital Tasarım ve Yaratıcılık</h3></summary>
+
+| Hafta | Konu | İçerik | Uygulama |
+| :---: | :--- | :--- | :--- |
+| **1** | **Canva** | Tasarımın temelleri, şablon kullanımı, renk teorisi. | *Kendi kişisel markanı/logonu tasarla.* |
+| **11** | **CapCut** | Video kurgu mantığı, geçişler, efektler. | *1 dakikalık "Ben Kimim?" vlog'u.* |
+
+</details>
+
+<details>
+<summary><h3>📝 Modül 2: Bulut Tabanlı Çalışma (Google Workspace)</h3></summary>
+
+| Hafta | Konu | İçerik | Uygulama |
+| :---: | :--- | :--- | :--- |
+| **2** | **Docs** | Doküman biçimlendirme, ortak çalışma. | *Grup proje raporu hazırlama.* |
+| **3** | **Slides** | Etkili sunum teknikleri, hikaye anlatıcılığı. | *Proje sunumu hazırlama.* |
+| **4** | **Forms** | Veri toplama, anket hazırlama, analiz. | *Okul içi anket düzenleme.* |
+| **7** | **Drive** | Dosya mimarisi, paylaşım izinleri, yedekleme. | *Dijital kütüphane oluşturma.* |
+
+</details>
+
+<details>
+<summary><h3>⚡ Modül 3: Organizasyon ve Verimlilik</h3></summary>
+
+| Hafta | Konu | İçerik | Uygulama |
+| :---: | :--- | :--- | :--- |
+| **5** | **Trello** | Kanban tekniği, proje yönetimi. | *Haftalık çalışma planı panosu.* |
+| **6** | **Notion** | Veritabanları, dijital ajanda, wiki. | *Kişisel gelişim takip sayfası.* |
+
+</details>
+
+<details>
+<summary><h3>🛡️ Modül 4: Dijital Güvenlik ve Etik</h3></summary>
+
+| Hafta | Konu | İçerik | Uygulama |
+| :---: | :--- | :--- | :--- |
+| **8** | **Siber Güvenlik** | Şifre güvenliği, 2FA, sosyal mühendislik. | *Güvenlik checklist kontrolü.* |
+| **12** | **Dijital Etik** | Medya okuryazarlığı, teyit.org, siber zorbalık. | *Fake news analiz atölyesi.* |
+
+</details>
+
+<details>
+<summary><h3>🤖 Modül 5: Yapay Zeka ve İnovasyon</h3></summary>
+
+| Hafta | Konu | İçerik | Uygulama |
+| :---: | :--- | :--- | :--- |
+| **9** | **AI Temelleri** | Yapay zeka nedir? Makine öğrenmesi, etik. | *AI araçlarını keşif turu.* |
+| **10** | **ChatGPT** | Prompt mühendisliği, üretken yapay zeka. | *AI ile bir hikaye/kod oluşturma.* |
+
+</details>
+
+---
+
+## 🚀 Hızlı Kurulum ve Başlangıç
+
+Eğitim materyallerini bilgisayarınıza indirmek ve kullanıma hazır hale getirmek için:
 
 ```bash
-# 1. Proje dizinine gidin
+# 1. Projeyi klonlayın
+git clone https://github.com/bahattinyunus/dijital_okuryazarlik_egitim_gsb.git
+
+# 2. Proje dizinine girin
 cd gsb_eğitim
 
-# 2. Kurulum sihirbazını çalıştırın
+# 3. Otomatik kurulum sihirbazını başlatın
 python setup_project.py
 ```
 
-Bu script sizin için:
-- ✅ Gerekli kütüphaneleri yükler
-- ✅ Klasör yapısını kontrol eder
-- ✅ İçerik sağlık taraması yapar
-- ✅ Güncel ders indeksini oluşturur
+> **Not:** Kurulum sihirbazı gerekli tüm bağımlılıkları yükleyecek, klasör yapısını kontrol edecek ve sizin için bir başlangıç raporu oluşturacaktır.
 
 ---
 
-## 🎯 Eğitim Amacı
+## 🤝 Katkıda Bulunun
 
-Katılımcıların dijital dünyayı **doğru, güvenli ve üretken** bir şekilde kullanmalarını sağlamak; temel dijital becerileri geliştirmek; **içerik üretimi**, **dijital güvenlik**, **veri bilinci** ve **yapay zeka farkındalığı** kazandırmak.
+Bu proje **açık kaynaklıdır** ve herkesin katkısına açıktır!
 
-### 🌟 Temel Hedefler
-- ✅ **Dijital Araçlar**: 8+ popüler araçta yetkinlik
-- ✅ **Güvenlik Bilinci**: Siber güvenlik farkındalığı  
-- ✅ **Yaratıcılık**: İçerik üretim becerileri
-- ✅ **İşbirliği**: Dijital ekip çalışması
-- ✅ **Eleştirel Düşünce**: Bilgi okuryazarlığı
-- ✅ **Etik Bilinç**: Dijital vatandaşlık
+1.  🍴 **Fork**layın.
+2.  🌿 **Branch** oluşturun (`git checkout -b ozellik/YeniDers`).
+3.  ✍️ **Commit**leyin (`git commit -m 'Yeni ders eklendi: Video Kurgu'`).
+4.  🚀 **Push**layın (`git push origin ozellik/YeniDers`).
+5.  🎉 **Pull Request** açın.
 
-## ⏱️ Eğitim Detayları
-
-| **Toplam Süre** | **Ders Sayısı** | **Ders Süresi** | **Format** |
-|------------------|------------------|------------------|------------|
-| 12 Saat          | 12 Ders          | 1 Saat/Ders     | Uygulamalı |
-
-> 🎓 **Not**: Her ders pratik projeler ve hands-on aktiviteler içerir.
+Detaylı rehber için [CONTRIBUTING.md](CONTRIBUTING.md) dosyasına göz atın.
 
 ---
-## 📌 Ders Planı
 
-### **1️⃣ Ders: Canva – Dijital Tasarımın Temelleri**
-- Canva arayüzünün tanıtılması
-- Hazır şablon kullanımı
-- Afiş, poster, sosyal medya grafiği oluşturma
-- Proje: Kendi afişini tasarla
+## 📄 Lisans
 
-### **2️⃣ Ders: Google Dokümanlar – Bulut Tabanlı Yazım Becerileri**
-- Google Workspace mantığı
-- Ortak çalışma, yorumlama, paylaşma
-- Şablon kullanımı
-
-### **3️⃣ Ders: Google Slaytlar – Sunum Hazırlama**
-- Temalar, geçişler, görsel ekleme
-- Etkili sunum teknikleri
-
-### **4️⃣ Ders: Google Formlar – Anket Oluşturma**
-- Quiz, form, geri bildirim tasarımı
-- Otomatik grafik ve tablo analizi
-
-### **5️⃣ Ders: Trello – Dijital Planlama ve Proje Yönetimi**
-- Kanban mantığı
-- Kart, liste ve pano oluşturma
-- Grup projesi yönetimi
-
-### **6️⃣ Ders: Notion – Bilgi Yönetimi ve Dijital Ajanda**
-- Sayfa, veritabanı, şablonlar
-- Dijital not tutma alışkanlığı
-
-### **7️⃣ Ders: Google Drive – Dosya Yönetimi ve Depolama**
-- Dosya düzeni oluşturma
-- Paylaşım izinleri
-
-### **8️⃣ Ders: Siber Güvenlik Temelleri**
-- Güvenli şifre oluşturma
-- 2FA, phishing farkındalığı
-- Dijital ayak izi
-
-### **9️⃣ Ders: Yapay Zeka Temelleri**
-- Günlük hayatta yapay zeka
-- AI kullanım örnekleri
-- Etik farkındalık
-- Atölye çalışması: [`AI Proje Atölyesi`](./ornek_calisma/yapay_zeka_lab/ai_proje_atolyesi.md)
-
-### **🔟 Ders: ChatGPT – Doğru Prompt Yazma**
-- Prompt teknikleri
-- Ödev, araştırma ve proje üretimi
-
-### **1️⃣1️⃣ Ders: CapCut – Basit Video Düzenleme**
-- Mobil ve web arayüz kullanımı
-- Kısa video kurgusu
-
-### **1️⃣2️⃣ Ders: Sosyal Medya Bilinci ve Dijital Etik**
-- Bilgi kirliliği
-- Dijital kimlik
-- Sorumlu medya tüketimi
-
----
-## 🎓 Kazanımlar
-Eğitim sonunda öğrenciler:
-- Dijital araçları bilinçli şekilde kullanabilir.
-- İçerik üretebilir (görsel, metin, video).
-- Dijital güvenlik kurallarını bilir.
-- Bulut tabanlı çalışma sistemlerini kullanabilir.
-- Yapay zekayı verimli şekilde kullanmayı öğrenir.
-
-
-## 📁 Repo İçeriği
-
-- `/ders_notlari/` → Her ders için slayt ve özet notlar
-
-- `/ornek_calisma/` → Öğrencilere verilecek uygulama örnekleri
-
-- `/scripts/` → Otomasyon scriptleri ve dashboard (course_tracker.py, lesson_generator.py, utils.py, dashboard.html)
-- `README.md` → Eğitimin genel açıklaması
-
-
-## 📈 Proje İstatistikleri
-
-```
-📊 İçerik Kapsamı:
-├── 12 Detaylı Ders Planı         ✅ 100%
-├── 50+ Pratik Proje Örneği       ✅ 100%  
-├── 100+ Şablon ve Template       ✅ 100%
-├── 200+ Yararlı Kaynak           ✅ 100%
-├── Değerlendirme Kriterleri      ✅ 100%
-└── Eğitmen Rehberleri           ✅ 100%
-
-🎯 Hedef Kitle: Lise düzeyi öğrenciler (14-18 yaş)
-📅 Güncelleme: Sürekli (Community driven)
-🌍 Dil: Türkçe (İngilizce çeviri planlanıyor)
-```
-
-## 🚀 Hızlı Başlangıç
-
-### Eğitmenler İçin
-```bash
-1. 📥 Repository'yi clone edin
-   git clone https://github.com/bahattinyunus/dijital_okuryazarlik_egitim_gsb.git
-
-2. 📂 INDEX.md dosyasını inceleyin
-   - Tüm ders planlarına erişim
-   - Öğretim materyalleri rehberi
-
-3. 🎯 İlk dersi seçin ve başlayın
-   - Her ders 60 dakika
-   - Hazır şablon ve örnekler
-```
-
-### Öğrenciler İçin
-```bash
-1. 🔍 Hangi araçları öğrenmek istiyorsun?
-   ├── 🎨 Tasarım → Canva
-   ├── 📝 Yazım → Google Workspace  
-   ├── 📋 Organizasyon → Trello, Notion
-   ├── 🤖 AI → ChatGPT
-   └── 🎬 Video → CapCut
-
-2. 📚 İlgili ders planını aç
-3. 🛠️ Praktik projeleri dene
-4. 🌟 Portfolyonunu oluştur
-```
-
-## 🤝 Katkıda Bulunma
-
-Bu proje **community-driven** bir yaklaşımla gelişmektedir. Katkınız değerli! 
-
-### 💡 Nasıl Katkıda Bulunabilirsiniz?
-- 🐛 **Bug Report**: Hata bildirimi
-- ✨ **Feature Request**: Yeni özellik önerisi
-- 📚 **İçerik Geliştirme**: Ders materyali ekleme
-- 🌍 **Çeviri**: Farklı dillere çeviri
-- 📖 **Dokümantasyon**: Rehber iyileştirme
-
-👥 **Detaylar için**: [CONTRIBUTING.md](CONTRIBUTING.md) dosyasını inceleyin.
-
-### 🌟 Hall of Fame
-Projeye katkıda bulunanlar:
-- [@bahattinyunus](https://github.com/bahattinyunus) - Proje kurucusu ve ana geliştirici
-
-## 📄 Lisans ve Kullanım
-
-Bu proje **MIT lisansı** ile lisanslanmıştır. 
-
-### ✅ İzin Verilen Kullanımlar
-- 🎓 Eğitim amaçlı kullanım
-- 📤 Kaynak belirterek paylaşım
-- 🔧 İçeriği geliştirme ve katkıda bulunma
-- 📋 Ticari olmayan projelerde kullanım
-
-**Detaylar**: [LICENSE](LICENSE) dosyasını okuyun.
-
-## 📞 İletişim ve Destek
-
-### 👨‍🏫 Proje Sahibi
-**Bahattin Yunus Çetin**  
-📧 Email: [bahattin.yunus@example.com]  
-💼 Rol: Yazılım Geliştirici & Dijital Okuryazarlık Eğitmeni  
-🐙 GitHub: [@bahattinyunus](https://github.com/bahattinyunus)
-
-### 🔗 Bağlantılar
-- 📋 **Proje Rehberi**: [INDEX.md](INDEX.md)
-- 🐛 **Issue Tracker**: [GitHub Issues](https://github.com/bahattinyunus/dijital_okuryazarlik_egitim_gsb/issues)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/bahattinyunus/dijital_okuryazarlik_egitim_gsb/discussions)
-- 🔒 **Güvenlik**: [SECURITY.md](SECURITY.md)
-
-## 📊 Repository Metrikleri
-
-![GitHub stars](https://img.shields.io/github/stars/bahattinyunus/dijital_okuryazarlik_egitim_gsb?style=social)
-![GitHub forks](https://img.shields.io/github/forks/bahattinyunus/dijital_okuryazarlik_egitim_gsb?style=social)
-![GitHub watchers](https://img.shields.io/github/watchers/bahattinyunus/dijital_okuryazarlik_egitim_gsb?style=social)
-
----
+Bu proje [MIT Lisansı](LICENSE) altında lisanslanmıştır.  
+Copyright © 2023 **Bahattin Yunus Çetin**
 
 <div align="center">
 
-### 🎉 Teşekkürler!
-
-Bu projeyi **star** ⭐ yapmayı unutmayın!  
-**Dijital okuryazarlık** geleceğin en önemli becerisidir. 🚀
-
-**Made with** ❤️ **for Turkish Youth**
+---
+<sub>Made with ❤️ by <a href="https://github.com/bahattinyunus">Bahattin Yunus</a> for Turkish Youth.</sub>
+<br>
+<a href="https://github.com/bahattinyunus/dijital_okuryazarlik_egitim_gsb/stargazers"><img src="https://img.shields.io/github/stars/bahattinyunus/dijital_okuryazarlik_egitim_gsb?style=social" alt="Stars"></a>
+<a href="https://github.com/bahattinyunus/dijital_okuryazarlik_egitim_gsb/network/members"><img src="https://img.shields.io/github/forks/bahattinyunus/dijital_okuryazarlik_egitim_gsb?style=social" alt="Forks"></a>
 
 </div>
