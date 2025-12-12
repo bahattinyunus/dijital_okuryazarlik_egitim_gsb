@@ -116,9 +116,16 @@ def build_index():
 def main():
     os.system('cls' if os.name == 'nt' else 'clear')
     print(f"{Colors.HEADER}{Colors.BOLD}")
-    print("===============================================")
-    print("   GSB Dijital Okuryazarlık Eğitimi - Kurulum   ")
-    print("===============================================")
+    print(r"""
+   ______  _____  ____     ___   _  __  _  _    _____     __  __   
+  / ____/ / ___/ / __ )   /   | | |/ / | |/ |  /___  \   / / / /   
+ / / __   \__ \ / __  |  / /| | |   /  | || |   ____) | / /_/ /    
+/ /_/ /  ___/ // /_/ /  / ___ | |   |  | || |  / ____/ / __  /     
+\____/  /____//_____/  /_/  |_| /_/\_\ |_||_| /_____/ /_/ /_/      
+                                                                   
+    GSB DİJİTAL OKURYAZARLIK EĞİTİMİ | KURULUM SİHİRBAZI v2.0
+    ========================================================
+    """)
     print(f"{Colors.ENDC}")
 
     check_python_version()
