@@ -165,3 +165,7 @@ Copyright © 2023 **Bahattin Yunus Çetin**
 <a href="https://github.com/bahattinyunus/dijital_okuryazarlik_egitim_gsb/network/members"><img src="https://img.shields.io/github/forks/bahattinyunus/dijital_okuryazarlik_egitim_gsb?style=social" alt="Forks"></a>
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
