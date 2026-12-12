@@ -156,20 +156,12 @@ Detaylı rehber için [CONTRIBUTING.md](CONTRIBUTING.md) dosyasına göz atın.
 Bu proje [MIT Lisansı](LICENSE) altında lisanslanmıştır.  
 Copyright © 2023 **Bahattin Yunus Çetin**
 
-<div align="center">
-
 ---
-<sub>Made with ❤️ by <a href="https://github.com/bahattinyunus">Bahattin Yunus</a> for Turkish Youth.</sub>
-<br>
-<a href="https://github.com/bahattinyunus/dijital_okuryazarlik_egitim_gsb/stargazers"><img src="https://img.shields.io/github/stars/bahattinyunus/dijital_okuryazarlik_egitim_gsb?style=social" alt="Stars"></a>
-<a href="https://github.com/bahattinyunus/dijital_okuryazarlik_egitim_gsb/network/members"><img src="https://img.shields.io/github/forks/bahattinyunus/dijital_okuryazarlik_egitim_gsb?style=social" alt="Forks"></a>
-
-</div>
 
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
